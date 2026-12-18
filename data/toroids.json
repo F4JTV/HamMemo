@@ -1,0 +1,33 @@
+{
+  "source": "Valeurs typiques Micrometals et Fair-Rite ; tolérance ± 5 % (poudre de fer), ± 20 à 25 % (ferrite)",
+  "toroids": [
+    {"name": "T37-2", "al": 4.0, "ferrite": false},
+    {"name": "T37-6", "al": 3.0, "ferrite": false},
+    {"name": "T50-2", "al": 4.9, "ferrite": false},
+    {"name": "T50-6", "al": 4.0, "ferrite": false},
+    {"name": "T68-2", "al": 5.7, "ferrite": false},
+    {"name": "T68-6", "al": 4.7, "ferrite": false},
+    {"name": "T80-2", "al": 5.5, "ferrite": false},
+    {"name": "T80-6", "al": 4.5, "ferrite": false},
+    {"name": "T94-2", "al": 8.4, "ferrite": false},
+    {"name": "T94-6", "al": 7.0, "ferrite": false},
+    {"name": "T106-2", "al": 13.5, "ferrite": false},
+    {"name": "T106-6", "al": 11.6, "ferrite": false},
+    {"name": "T130-2", "al": 11.0, "ferrite": false},
+    {"name": "T130-6", "al": 9.6, "ferrite": false},
+    {"name": "T200-2", "al": 12.0, "ferrite": false},
+    {"name": "T200-6", "al": 10.0, "ferrite": false},
+    {"name": "FT37-43", "al": 350, "ferrite": true},
+    {"name": "FT50-43", "al": 440, "ferrite": true},
+    {"name": "FT82-43", "al": 470, "ferrite": true},
+    {"name": "FT114-43", "al": 510, "ferrite": true},
+    {"name": "FT140-43", "al": 885, "ferrite": true},
+    {"name": "FT240-43", "al": 1075, "ferrite": true},
+    {"name": "FT37-61", "al": 55, "ferrite": true},
+    {"name": "FT50-61", "al": 69, "ferrite": true},
+    {"name": "FT82-61", "al": 73, "ferrite": true},
+    {"name": "FT114-61", "al": 79, "ferrite": true},
+    {"name": "FT140-61", "al": 140, "ferrite": true},
+    {"name": "FT240-61", "al": 171, "ferrite": true}
+  ]
+}

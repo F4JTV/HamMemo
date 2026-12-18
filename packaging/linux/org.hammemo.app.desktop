@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=HamMemo
+GenericName=Amateur radio memo
+GenericName[fr]=Aide-mémoire radioamateur
+Comment=Band limits, band plans, converters and radio calculators
+Comment[fr]=Limites et plans de bande, convertisseurs et calculs radio
+Exec=hammemo
+Icon=hammemo
+Terminal=false
+Categories=HamRadio;Utility;Education;
+Keywords=radio;amateur;ham;band plan;dBm;EIRP;antenna;
+StartupWMClass=hammemo

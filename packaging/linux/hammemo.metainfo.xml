@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.hammemo.app</id>
+  <name>HamMemo</name>
+  <summary>Amateur radio memo, converters and calculators</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <developer id="org.sdrpp.community">
+    <name>SDR++ Community</name>
+  </developer>
+  <description>
+    <p>Band limits by ITU region and French territory, IARU band plans, operating codes, useful frequencies, DXCC entities, coaxial cables, electronics formulas, and more than thirty calculators including radiated power. Works offline.</p>
+  </description>
+  <launchable type="desktop-id">hammemo.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-17"/>
+  </releases>
+</component>

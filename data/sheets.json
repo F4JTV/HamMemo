@@ -1,0 +1,146 @@
+{
+  "phonetic": {
+    "layout": "kv",
+    "source": "Règlement des radiocommunications, appendice 14",
+    "sections": [
+      {"title": "Lettres", "rows": [["A", "Alfa", "AL fah"], ["B", "Bravo", "BRA vo"], ["C", "Charlie", "TCHAR li"], ["D", "Delta", "DEL tah"], ["E", "Echo", "EK o"], ["F", "Foxtrot", "FOX trott"], ["G", "Golf", "GOLF"], ["H", "Hotel", "ho TELL"], ["I", "India", "IN di ah"], ["J", "Juliett", "djou li ETT"], ["K", "Kilo", "KI lo"], ["L", "Lima", "LI mah"], ["M", "Mike", "MA ïk"], ["N", "November", "no VEMM ber"], ["O", "Oscar", "OSS kar"], ["P", "Papa", "pah PAH"], ["Q", "Quebec", "ké BEK"], ["R", "Romeo", "RO mi o"], ["S", "Sierra", "si ER rah"], ["T", "Tango", "TANG go"], ["U", "Uniform", "YOU ni form"], ["V", "Victor", "VIK tor"], ["W", "Whiskey", "OUISS ki"], ["X", "X-ray", "EKSS ré"], ["Y", "Yankee", "YANG ki"], ["Z", "Zoulou (Zulu)", "ZOU lou"]]},
+      {"title": "Chiffres", "note": "Table de l'appendice 14 du RR, peu utilisée par les radioamateurs.", "rows": [["0", "Nadazero", "na da zé ro"], ["1", "Unaone", "ou na ouane"], ["2", "Bissotwo", "bis so tou"], ["3", "Terrathree", "té ra tri"], ["4", "Kartefour", "kar té four"], ["5", "Pantafive", "pan ta faïve"], ["6", "Soxisix", "sok si six"], ["7", "Setteseven", "sé té sèv'n"], ["8", "Oktoeight", "ok to eït"], ["9", "Novenine", "no vé naïne"]]}
+    ]
+  },
+  "qcode": {
+    "layout": "kv",
+    "intro": "À l'examen, QRK désigne la lisibilité et QSA la force. L'usage radioamateur les intervertit souvent.",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026, recommandation UIT-R M.1172",
+    "sections": [
+      {"title": "Les 22 codes du programme", "note": "Suivi d'un point d'interrogation, le code pose la question ; sinon il y répond.", "rows": [["QRA", "Nom de la station", "Quel est le nom de votre station ?"], ["QRG", "Fréquence exacte", "Quelle est ma fréquence exacte ?"], ["QRH", "Fréquence instable", "Ma fréquence varie-t-elle ?"], ["QRK", "Lisibilité, de 1 à 5", "Quelle est l'intelligibilité de mes signaux ? 1 mauvaise, 5 excellente"], ["QRL", "Occupé", "Êtes-vous occupé ? En CW, sert à vérifier que la fréquence est libre"], ["QRM", "Brouillage, de 1 à 5", "Êtes-vous brouillé ? 1 nullement, 5 très fortement"], ["QRN", "Parasites, de 1 à 5", "Êtes-vous gêné par des parasites ? 1 nullement, 5 très fortement"], ["QRO", "Augmenter la puissance", "Dois-je augmenter la puissance ?"], ["QRP", "Diminuer la puissance", "Dois-je diminuer la puissance ? Désigne aussi le trafic à faible puissance"], ["QRT", "Cesser la transmission", "Dois-je cesser la transmission ?"], ["QRU", "Rien pour vous", "Avez-vous quelque chose pour moi ?"], ["QRV", "Prêt", "Êtes-vous prêt ?"], ["QRX", "Attente, rappel à une heure donnée", "À quel moment me rappellerez-vous ?"], ["QRZ", "Vous êtes appelé par", "Par qui suis-je appelé ?"], ["QSA", "Force des signaux, de 1 à 5", "Quelle est la force de mes signaux ? 1 à peine perceptible, 5 très bonne"], ["QSB", "Évanouissement", "La force de mes signaux varie-t-elle ?"], ["QSL", "Accusé de réception", "Pouvez-vous accuser réception ? Désigne aussi la carte de confirmation"], ["QSO", "Contact direct", "Pouvez-vous communiquer avec ... directement ?"], ["QSP", "Retransmission", "Voulez-vous retransmettre à ... ?"], ["QSY", "Changement de fréquence", "Dois-je changer de fréquence ?"], ["QTH", "Position", "Quelle est votre position ?"], ["QTR", "Heure exacte", "Quelle est l'heure exacte ?"]]},
+      {"title": "Autres codes courants", "rows": [["QRQ", "Transmettre plus vite", "Dois-je transmettre plus vite ?"], ["QRS", "Transmettre plus lentement", "Dois-je transmettre plus lentement ?"], ["QSK", "Écoute entre les signaux", "Pouvez-vous m'entendre entre vos signaux ? (break-in)"], ["QSX", "Écoute sur une autre fréquence", "Écoutez-vous ... sur ... kHz ?"], ["QTC", "Messages à transmettre", "Combien de télégrammes avez-vous à transmettre ?"], ["QST", "Appel à tous les amateurs", "Usage radioamateur, hors code UIT"]]}
+    ]
+  },
+  "report": {
+    "layout": "kv",
+    "intro": "Phonie : R et S (« 59 »). CW : R, S et T (« 599 »). En SSTV, RSV : V note la qualité de l'image de 1 à 5.",
+    "source": "IARU Région 1, recommandation technique R.1",
+    "sections": [
+      {"title": "R : lisibilité", "rows": [["1", "Illisible"], ["2", "À peine lisible", "quelques mots de temps en temps"], ["3", "Lisible avec difficulté"], ["4", "Lisible presque sans difficulté"], ["5", "Parfaitement lisible"]]},
+      {"title": "S : force, lue au S-mètre", "note": "Un point S vaut 6 dB. Niveaux IARU Région 1 sur 50 Ω : HF en dessous de 30 MHz, VHF et au-dessus.", "rows": [["1", "Signal à peine perceptible", "-121 dBm en HF, -141 dBm en VHF"], ["2", "Très faible", "-115 dBm, -135 dBm"], ["3", "Faible", "-109 dBm, -129 dBm"], ["4", "Passable", "-103 dBm, -123 dBm"], ["5", "Assez bon", "-97 dBm, -117 dBm"], ["6", "Bon", "-91 dBm, -111 dBm"], ["7", "Modérément fort", "-85 dBm, -105 dBm"], ["8", "Fort", "-79 dBm, -99 dBm"], ["9", "Très fort", "-73 dBm (50 µV), -93 dBm (5 µV)"]]},
+      {"title": "T : tonalité, en CW uniquement", "rows": [["1", "Note très ronflée, rauque"], ["2", "Note ronflée, sans trace de musicalité"], ["3", "Note ronflée, légèrement musicale"], ["4", "Note assez ronflée, assez musicale"], ["5", "Note musicale modulée"], ["6", "Note modulée, léger sifflement"], ["7", "Note presque pure, légère ondulation"], ["8", "Bonne note, trace d'ondulation"], ["9", "Note pure"]]}
+    ]
+  },
+  "cwabbr": {
+    "layout": "kv",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026, recommandation T/R 61-02",
+    "sections": [
+      {"title": "Procédure", "rows": [["AR", "Fin de message", "collé, · — · — ·"], ["AS", "Attendez", "collé, · — · · ·"], ["BK", "Interruption, retour immédiat"], ["BT", "Séparation", "collé, — · · · —"], ["CL", "Fermeture de la station"], ["CQ", "Appel général"], ["DE", "De, sépare les deux indicatifs"], ["K", "Invitation à transmettre"], ["KN", "Invitation à une station précise", "collé, — · — — ·"], ["R", "Reçu"], ["VA ou SK", "Fin de vacation", "collé, · · · — · —"]]},
+      {"title": "Abréviations", "rows": [["73", "Amitiés"], ["88", "Affectueusement"], ["ABT", "Environ"], ["AGN", "De nouveau"], ["ANT", "Antenne"], ["B4", "Déjà contacté"], ["C", "Oui, correct"], ["CPY", "Copié"], ["CUAGN", "Au plaisir de vous retrouver"], ["CW", "Télégraphie"], ["DR", "Cher"], ["DX", "Longue distance"], ["ES", "Et"], ["FB", "Excellent"], ["FER", "Pour"], ["GA, GE, GM, GN", "Bon après-midi, bonsoir, bonjour, bonne nuit"], ["GL", "Bonne chance"], ["HI", "Rire"], ["HPE", "J'espère"], ["HR", "Ici"], ["HW", "Comment me recevez-vous ?"], ["INFO", "Information"], ["LOC", "Locator"], ["MNI", "Beaucoup"], ["MSG", "Message"], ["NR", "Numéro"], ["NW", "Maintenant"], ["OM", "Opérateur"], ["OP", "Prénom de l'opérateur"], ["PSE", "S'il vous plaît"], ["PWR", "Puissance"], ["RIG", "Matériel"], ["RPT", "Répétez"], ["RST", "Report"], ["RX", "Récepteur"], ["SIG", "Signal"], ["SRI", "Désolé"], ["TEST", "Concours"], ["TKS, TNX, TU", "Merci"], ["TX", "Émetteur"], ["UR", "Votre"], ["VY", "Très"], ["WX", "Météo"], ["XYL", "Épouse"], ["YL", "Opératrice"]]}
+    ]
+  },
+  "morse": {
+    "layout": "mono",
+    "source": "Recommandation UIT-R M.1677",
+    "sections": [
+      {"title": "Lettres", "rows": [["A", "· —"], ["B", "— · · ·"], ["C", "— · — ·"], ["D", "— · ·"], ["E", "·"], ["F", "· · — ·"], ["G", "— — ·"], ["H", "· · · ·"], ["I", "· ·"], ["J", "· — — —"], ["K", "— · —"], ["L", "· — · ·"], ["M", "— —"], ["N", "— ·"], ["O", "— — —"], ["P", "· — — ·"], ["Q", "— — · —"], ["R", "· — ·"], ["S", "· · ·"], ["T", "—"], ["U", "· · —"], ["V", "· · · —"], ["W", "· — —"], ["X", "— · · —"], ["Y", "— · — —"], ["Z", "— — · ·"]]},
+      {"title": "Chiffres", "rows": [["1", "· — — — —"], ["2", "· · — — —"], ["3", "· · · — —"], ["4", "· · · · —"], ["5", "· · · · ·"], ["6", "— · · · ·"], ["7", "— — · · ·"], ["8", "— — — · ·"], ["9", "— — — — ·"], ["0", "— — — — —"]]},
+      {"title": "Ponctuation et accents", "rows": [[".", "· — · — · —", "point"], [",", "— — · · — —", "virgule"], ["?", "· · — — · ·", "interrogation"], ["/", "— · · — ·", "barre de fraction"], ["=", "— · · · —", "séparation, BT"], ["+", "· — · — ·", "fin de message, AR"], ["-", "— · · · · —", "tiret"], ["@", "· — — · — ·", "arobase, AC"], ["( KN", "— · — — ·", "parenthèse ouvrante, KN"], [")", "— · — — · —", "parenthèse fermante"], ["'", "· — — — — ·", "apostrophe"], [":", "— — — · · ·", "deux-points"], ["\"", "· — · · — ·", "guillemets"], ["É", "· · — · ·", ""], ["È, À", "· — · · —  ,  · — — · —", ""], ["Ç", "— · — · ·", ""]]},
+      {"title": "Signaux de service", "rows": [["AR", "· — · — ·", "fin de message"], ["AS", "· — · · ·", "attente"], ["VA", "· · · — · —", "fin de vacation"], ["SOS", "· · · — — — · · ·", "détresse"], ["HH", "· · · · · · · ·", "erreur"]]},
+      {"title": "Rythme", "rows": [["1", "Point", "unité de base : 1200 / vitesse en mots par minute, en ms"], ["3", "Trait, espace entre deux lettres"], ["1", "Espace entre deux signes d'une lettre"], ["7", "Espace entre deux mots"]]}
+    ]
+  },
+  "emission": {
+    "layout": "kv",
+    "intro": "Trois caractères : modulation, signal, information. Exemple : J3E.",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026, appendice 1 du RR",
+    "sections": [
+      {"title": "1. Modulation de la porteuse", "rows": [["A", "Amplitude, double bande latérale"], ["B", "Amplitude, bandes latérales indépendantes"], ["C", "Amplitude, bande latérale résiduelle"], ["D", "Amplitude et angulaire"], ["F", "Fréquence"], ["G", "Phase"], ["H", "BLU, porteuse complète"], ["J", "BLU, porteuse supprimée"], ["R", "BLU, porteuse réduite"], ["N", "Porteuse non modulée"], ["K à V", "Trains d'impulsions"], ["W, X", "Combinaisons, autres cas"]]},
+      {"title": "2. Signal modulant", "rows": [["0", "Aucun signal modulant"], ["1", "Une voie numérique, sans sous-porteuse"], ["2", "Une voie numérique, avec sous-porteuse"], ["3", "Une voie analogique"], ["7", "Plusieurs voies numériques"], ["8", "Plusieurs voies analogiques"], ["9", "Numérique et analogique"]]},
+      {"title": "3. Information transmise", "rows": [["A", "Télégraphie auditive"], ["B", "Télégraphie automatique"], ["C", "Fac-similé, image fixe"], ["D", "Données"], ["E", "Téléphonie"], ["F", "Télévision, vidéo"], ["N", "Aucune information"], ["W", "Combinaison"], ["X", "Autres cas"]]},
+      {"title": "Exemples", "rows": [["A1A", "CW manipulée à la main"], ["A1B", "CW générée par une machine"], ["A3E", "AM, téléphonie"], ["F2A", "CW sur émetteur FM"], ["F3E", "FM, téléphonie"], ["G3E", "Modulation de phase, téléphonie"], ["J3E", "BLU, téléphonie", "2K40J3E avec la largeur de bande"], ["G2B", "PSK31"], ["J3C", "SSTV en BLU"], ["J2B", "RTTY par modulation audio en BLU"], ["J2D", "Données par modem audio en BLU", "VARA HF, FT8"], ["F1B", "RTTY par déplacement de fréquence (FSK)"], ["F2D", "Packet 1200 bauds AFSK en FM", "APRS"], ["F1D", "Packet 9600 bauds FSK"], ["F7W", "D-STAR, voix et données"], ["C3F", "Télévision analogique AM"], ["F3F", "Télévision analogique FM"], ["N0N", "Porteuse pure"]]},
+      {"title": "Largeur de bande en préfixe", "note": "La lettre (H, K, M, G) tient la place de la virgule.", "rows": [["2K70", "2,7 kHz"], ["400H", "400 Hz"], ["16K0", "16 kHz"], ["6M00", "6 MHz"]]}
+    ]
+  },
+  "callsign": {
+    "layout": "kv",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026, arrêté du 21/09/2000 modifié",
+    "sections": [
+      {"title": "Préfixe, selon l'adresse de la station", "rows": [["F", "France continentale"], ["TK", "Corse"], ["FG", "Guadeloupe", "Région 2"], ["FM", "Martinique", "Région 2"], ["FY", "Guyane", "Région 2"], ["FR", "La Réunion", "Région 1"], ["FH", "Mayotte", "Région 1"], ["FJ", "Saint-Barthélemy", "Région 2"], ["FS", "Saint-Martin", "Région 2"], ["FP", "Saint-Pierre-et-Miquelon", "Région 2"], ["FK", "Nouvelle-Calédonie", "Région 3"], ["FO", "Polynésie française, Clipperton", "Région 3, Région 2 pour Clipperton"], ["FW", "Wallis-et-Futuna", "Région 3"], ["FT", "Terres australes et antarctiques", "Région 1 ou 3 selon l'île"], ["FX", "Satellites français"]]},
+      {"title": "Chiffre, selon le certificat", "rows": [["0", "Ex-classe 3"], ["1", "Ex-classe 2"], ["4", "Nouveaux opérateurs (HAREC), ex-classe 2"], ["5, 6, 8", "Ex-classe 1 et radio-clubs"], ["2, 3, 7, 9", "Réserve, quelques indicatifs anciens"]]},
+      {"title": "Suffixe", "rows": [["AAA-UZZ", "Indicatifs individuels"], ["AA-ZZ", "Indicatifs individuels anciens, outre-mer et Corse"], ["Kxx", "Radio-clubs"], ["Vxx", "Opérateurs de l'UE installés plus de 3 mois"], ["Wxx", "Opérateurs hors UE installés plus de 3 mois"], ["Zxx", "Relais et balises"]]},
+      {"title": "Indicatifs spéciaux", "rows": [["TM", "France continentale"], ["TK", "Corse"], ["TO", "Outre-mer, Régions 1 et 2"], ["TX", "Pacifique et TAAF"], ["15 j", "Durée maximale, non consécutifs, sur 6 mois", "demande 20 jours ouvrables à l'avance"]]},
+      {"title": "Après l'indicatif", "rows": [["/P", "Portable"], ["/M", "Mobile terrestre"], ["/MM", "Mobile maritime"]]}
+    ]
+  },
+  "rules": {
+    "layout": "kv",
+    "intro": "Résumé pour la France. Les textes officiels font foi.",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026 ; décision ARCEP 12-1241 modifiée",
+    "sections": [
+      {"title": "Puissance maximale, en crête à la sortie de l'émetteur", "rows": [["500 W", "En dessous de 28 MHz"], ["250 W", "28 à 29,7 MHz"], ["120 W", "Au-dessus de 30 MHz"], ["1 W PIRE", "2200 m et 630 m"], ["15 W PIRE", "60 m"], ["10 W", "Classe 3", "144-146 MHz uniquement"]]},
+      {"title": "Largeur de bande occupée maximale", "rows": [["6 kHz", "En dessous de 28 MHz"], ["12 kHz", "28 à 144 MHz"], ["20 kHz", "144 à 225 MHz"], ["—", "Au-dessus de 225 MHz", "pas de limite chiffrée, occuper le minimum"]]},
+      {"title": "Trafic", "rows": [["15 min", "Indicatif au début, à la fin et au moins toutes les 15 minutes"], ["Journal", "Journal de bord à tenir"], ["Clair", "Interdiction de coder pour masquer le sens des messages"], ["Mesure", "Un indicateur de puissance est obligatoire"]]},
+      {"title": "Déclaration et antennes", "rows": [["> 5 W PAR", "Station fixe à déclarer à l'ANFR dans les 2 mois", "PAR maximale par gamme HF, VHF, UHF et SHF ; portable et mobile non concernés"], ["> 12 m", "Pylône : déclaration préalable en mairie"], ["500 m", "Abords d'un monument : avis de l'Architecte des Bâtiments de France"], ["66-457", "Loi sur le droit à l'antenne en immeuble collectif"]]},
+      {"title": "Rayonnements non essentiels", "rows": [["43+10logP", "Atténuation minimale en dBc, P en watts"], ["-50 dBc", "Limite suffisante en dessous de 30 MHz"], ["-70 dBc", "Limite suffisante au-dessus de 30 MHz"]]},
+      {"title": "Exposition du public, décret 2002-775", "rows": [["87 V/m", "0,15 à 1 MHz"], ["87/√f", "1 à 10 MHz, f en MHz"], ["28 V/m", "10 à 400 MHz"], ["1,375·√f", "400 à 2000 MHz, f en MHz"], ["61 V/m", "2 à 300 GHz"]]}
+    ]
+  },
+  "spectrum": {
+    "layout": "kv",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026",
+    "sections": [
+      {"title": "Gammes d'ondes", "rows": [["VLF", "Moins de 30 kHz", "myriamétriques, plus de 10 km"], ["LF", "30 à 300 kHz", "kilométriques, 1 à 10 km"], ["MF", "300 kHz à 3 MHz", "hectométriques, 100 m à 1 km"], ["HF", "3 à 30 MHz", "décamétriques, 10 à 100 m"], ["VHF", "30 à 300 MHz", "métriques, 1 à 10 m"], ["UHF", "300 MHz à 3 GHz", "décimétriques, 10 cm à 1 m"], ["SHF", "3 à 30 GHz", "centimétriques, 1 à 10 cm"], ["EHF", "30 à 300 GHz", "millimétriques, 1 à 10 mm"]]},
+      {"title": "Lettres hyperfréquences (IEEE)", "rows": [["L", "1 à 2 GHz"], ["S", "2 à 4 GHz"], ["C", "4 à 8 GHz"], ["X", "8 à 12 GHz"], ["Ku", "12 à 18 GHz"], ["K", "18 à 27 GHz"], ["Ka", "27 à 40 GHz"], ["V", "40 à 75 GHz"], ["W", "75 à 110 GHz"]]}
+    ]
+  },
+  "distress": {
+    "layout": "kv",
+    "source": "RR appendices 15 et 18, CEPT, IARU",
+    "sections": [
+      {"title": "Détresse et secours", "note": "Émission réservée à une détresse réelle ou aux services habilités.", "rows": [["121,500 MHz", "Détresse aéronautique", "AM ; signal de guidage des balises"], ["123,100 MHz", "Recherche et sauvetage aéronautique", "AM"], ["243,000 MHz", "Détresse aéronautique militaire", "AM"], ["406,0 à 406,1 MHz", "Balises COSPAS-SARSAT", "EPIRB, ELT, PLB"], ["156,800 MHz", "Canal 16 maritime, détresse et appel", "FM"], ["156,525 MHz", "Canal 70 maritime, appel sélectif numérique", "aucune voix"], ["2182 kHz", "Détresse maritime", "BLS"], ["2187,5 kHz", "Appel sélectif numérique maritime"], ["161,300 MHz", "Canal E, secours en montagne", "FM"]]},
+      {"title": "Centres d'activité d'urgence radioamateurs", "rows": [["3760 kHz", "Région 1"], ["7110 kHz", "Régions 1 et 3"], ["14300 kHz", "Mondial"], ["18160 kHz", "Mondial"], ["21360 kHz", "Mondial"], ["3985 kHz", "Région 2"], ["7240 kHz", "Région 2"]]},
+      {"title": "PMR446, 0,5 W PAR, antenne intégrée", "note": "Canaux analogiques au pas de 12,5 kHz.", "rows": [["1", "446,00625 MHz"], ["2", "446,01875 MHz"], ["3", "446,03125 MHz"], ["4", "446,04375 MHz"], ["5", "446,05625 MHz"], ["6", "446,06875 MHz"], ["7", "446,08125 MHz"], ["8", "446,09375 MHz"], ["9", "446,10625 MHz"], ["10", "446,11875 MHz"], ["11", "446,13125 MHz"], ["12", "446,14375 MHz"], ["13", "446,15625 MHz"], ["14", "446,16875 MHz"], ["15", "446,18125 MHz"], ["16", "446,19375 MHz"]]},
+      {"title": "CB 27 MHz, canaux courants", "rows": [["9", "27,065 MHz", "appel et urgence"], ["19", "27,185 MHz", "routiers, AM"], ["27", "27,275 MHz", "appel BLU et FM"], ["40", "27,405 MHz", "dernier canal"]]}
+    ]
+  },
+  "connectors": {
+    "layout": "kv",
+    "sections": [
+      {"title": "Connecteurs RF", "rows": [["UHF", "PL-259 / SO-239", "impédance non constante, à garder sous 150 MHz ; robuste en HF"], ["N", "50 Ω, jusqu'à 11 GHz", "étanche ; 18 GHz en version de précision"], ["BNC", "50 ou 75 Ω, jusqu'à 4 GHz", "baïonnette, mesure et portatifs"], ["TNC", "50 Ω, jusqu'à 11 GHz", "BNC à visser"], ["SMA", "50 Ω, jusqu'à 18 GHz", "portatifs, hyperfréquences"], ["RP-SMA", "SMA à contact central inversé", "Wi-Fi, incompatible avec la SMA"], ["7/16 DIN", "50 Ω, jusqu'à 7,5 GHz", "forte puissance"], ["F", "75 Ω, jusqu'à 3 GHz", "télévision, satellite"], ["FME", "50 Ω, jusqu'à 2 GHz", "antennes mobiles"], ["MCX, MMCX", "50 Ω, jusqu'à 6 GHz", "à enclipser"], ["U.FL", "50 Ω, jusqu'à 6 GHz", "circuit imprimé, une trentaine de cycles"]]},
+      {"title": "Alimentation", "rows": [["Powerpole", "Anderson 15, 30 ou 45 A", "vu côté contact, capots en haut et languettes en bas : rouge à gauche, noir à droite (norme ARES)"], ["XT60", "60 A", "batteries"], ["T", "Connecteur 2 broches de poste mobile"]]}
+    ]
+  },
+  "pinouts": {
+    "layout": "kv",
+    "intro": "Vérifier sur la notice du poste avant de souder : une même prise change de brochage selon les modèles, et une broche porte parfois une tension.",
+    "sections": [
+      {"title": "Mini-DIN 6 DATA (packet)", "note": "Sur plusieurs postes HF Yaesu, la broche 4 devient l'entrée FSK.", "rows": [["1", "Entrée données (vers micro)"], ["2", "Masse"], ["3", "PTT", "à la masse pour émettre"], ["4", "Sortie données 9600 bauds"], ["5", "Sortie données 1200 bauds"], ["6", "Squelch (SQL)"]]},
+      {"title": "Micro 8 broches ronde, Icom", "rows": [["1", "Micro"], ["2", "+ 8 V"], ["3", "Fréquence haut, bas"], ["4", "Squelch ou non connecté"], ["5", "PTT"], ["6", "Masse PTT"], ["7", "Masse micro"], ["8", "Sortie BF ou non connecté"]]},
+      {"title": "Micro 8 broches ronde, Kenwood", "rows": [["1", "Micro"], ["2", "PTT"], ["3", "Bas"], ["4", "Haut"], ["5", "+ 8 V"], ["6", "Non connecté"], ["7", "Masse micro"], ["8", "Masse"]]},
+      {"title": "Micro 8 broches ronde, Yaesu", "rows": [["1", "Haut"], ["2", "+ 5 V"], ["3", "Bas"], ["4", "Rapide (FAST)"], ["5", "Masse"], ["6", "PTT"], ["7", "Masse micro"], ["8", "Micro"]]},
+      {"title": "RS-232, DE-9", "rows": [["1", "DCD"], ["2", "RXD, réception"], ["3", "TXD, émission"], ["4", "DTR"], ["5", "Masse"], ["6", "DSR"], ["7", "RTS", "commande PTT fréquente"], ["8", "CTS"], ["9", "RI"]]},
+      {"title": "Divers", "rows": [["CI-V", "Jack 3,5 mm mono", "pointe : données, corps : masse"], ["XLR 3", "1 masse, 2 point chaud, 3 point froid"]]},
+      {"title": "Régulateurs TO-220, vus de face", "rows": [["78xx", "Entrée, masse, sortie", "broches 1, 2, 3"], ["79xx", "Masse, entrée, sortie"], ["LM317", "Réglage, sortie, entrée"], ["LM337", "Réglage, entrée, sortie"]]}
+    ]
+  },
+  "formulas": {
+    "layout": "formula",
+    "intro": "Le formulaire de l'examen, regroupé par thème.",
+    "source": "Cours F6GPX / F6KGL, édition d'octobre 2026, annexes",
+    "sections": [
+      {"title": "Ohm et Joule", "rows": [["U = R · I", "Loi d'Ohm"], ["P = U · I = U² / R = R · I²", "Puissance"], ["Q = I · t", "Quantité d'électricité", "coulombs ; 1 Ah = 3600 C"], ["E = P · t = U · Q", "Énergie"], ["R = ρ · L / s", "Résistance d'un fil", "cuivre : ρ = 1,7 · 10⁻⁸ Ω·m"], ["Rt = R1 + R2 + …", "Série"], ["1/Rt = 1/R1 + 1/R2 + …", "Parallèle"], ["U1 = Ut · R1 / Rt", "Diviseur de tension"]]},
+      {"title": "Courants alternatifs", "rows": [["t = 1 / f", "Période et fréquence"], ["ω = 2 · π · f", "Pulsation"], ["Ueff = Umax / √2", "Valeur efficace", "0,707 · Umax"], ["Ucc = 2 · Umax = 2,828 · Ueff", "Crête à crête"]]},
+      {"title": "Bobines et condensateurs", "rows": [["ZL = 2π · f · L", "Réactance d'une bobine", "6,283 · f(MHz) · L(µH), en ohms"], ["ZC = 1 / (2π · f · C)", "Réactance d'un condensateur", "159,15 / f(MHz) / C(nF), en ohms"], ["L = N² · R² / (22,86 · R + 25,4 · l)", "Bobine à air (Wheeler)", "µH, R rayon et l longueur en cm, à 1 % près si l > 0,8 · R ; l'annexe du cours arrondit à 22,5 et 25"], ["C = ε · S / e", "Condensateur plan"], ["Q = C · U ; E = ½ · C · U²", "Charge et énergie"], ["T = R · C", "Constante de temps", "charge complète : 5 · T"]]},
+      {"title": "Transformateurs, piles, appareils de mesure", "rows": [["N = ns / np = Us / Up = Ip / Is", "Rapport de transformation"], ["Zs = Zp · N²", "Impédance"], ["η = Ps / Pp", "Rendement"], ["Ri = (E - U) / I", "Résistance interne"], ["R = Ut / Ig - Ri", "Voltmètre"], ["R = U / (It - Ig)", "Ampèremètre (shunt)"]]},
+      {"title": "Décibels et circuits accordés", "rows": [["G(dB) = 10 · log(Ps / Pe)", "Gain en puissance"], ["G(dB) = 20 · log(Us / Ue)", "Gain en tension"], ["f = 1 / (2π · R · C)", "Coupure RC", "159,15 / R(kΩ) / C(µF), en Hz"], ["f = 1 / (2π · √(L · C))", "Thomson, résonance LC", "159,15 / √(L(µH) · C(pF)), en MHz"], ["Z = L / (R · C)", "Impédance du bouchon"], ["Q = √(L / C) / R", "Facteur Q"], ["B = f0 / Q", "Bande passante à -3 dB"], ["B(-60 dB) / B(-3 dB)", "Facteur de forme"]]},
+      {"title": "Transistors, amplificateurs, mélangeurs", "rows": [["Ic = β · Ib ; Ie = Ib + Ic", "Émetteur commun"], ["G = -R2 / R1", "Ampli opérationnel inverseur"], ["F1 + F2 et |F1 - F2|", "Mélangeur"], ["Fim = 2 · FO ± HF", "Fréquence image", "ou 2 · FI ± HF selon le montage"]]},
+      {"title": "Antennes et lignes", "rows": [["λ(m) = 300 / f(MHz)", "Longueur d'onde", "exactement 299,79 / f(MHz)"], ["L(m) = 150 / f(MHz)", "Doublet demi-onde théorique", "exactement 149,90 / f ; environ 142,5 / f une fois raccourci de 5 %"], ["L(m) = 75 / f(MHz)", "Quart d'onde théorique", "exactement 74,95 / f ; environ 71 / f une fois raccourci de 5 %"], ["PAR = P · G(rapport, dBd)", "Puissance apparente rayonnée"], ["PIRE = PAR · 1,64", "PIRE", "PAR + 2,15 dB ; le cours arrondit à 2,14 dB"], ["Zfort / Zfaible = (1 + ρ) / (1 - ρ)", "ROS"], ["ρ = √(Pr / Pe) ; TOS = 100 · ρ", "Coefficient de réflexion"], ["Zc = √(Ze · Zs)", "Ligne quart d'onde"], ["Ze = Zs", "Ligne demi-onde"]]},
+      {"title": "Modulations", "rows": [["K = (A - a) / (A + a)", "Taux de modulation AM"], ["m = excursion / BF max", "Indice de modulation FM"], ["B = 2 · (m + 1) · BF max", "Règle de Carson"]]}
+    ]
+  },
+  "colors": {
+    "layout": "kv",
+    "source": "Annexe du cours, F4FPS",
+    "sections": [
+      {"title": "Code des couleurs", "note": "« Ne Mangez Rien Ou Je Vous Battrai VIOlemment, Grand BOA »", "rows": [["Noir", "chiffre 0 · × 1"], ["Marron", "chiffre 1 · × 10", "tolérance ± 1 %"], ["Rouge", "chiffre 2 · × 100", "tolérance ± 2 %"], ["Orange", "chiffre 3 · × 1 k"], ["Jaune", "chiffre 4 · × 10 k"], ["Vert", "chiffre 5 · × 100 k", "tolérance ± 0,5 %"], ["Bleu", "chiffre 6 · × 1 M", "tolérance ± 0,25 %"], ["Violet", "chiffre 7 · × 10 M", "tolérance ± 0,1 %"], ["Gris", "chiffre 8", "tolérance ± 0,05 %"], ["Blanc", "chiffre 9"], ["Or", "× 0,1", "tolérance ± 5 %"], ["Argent", "× 0,01", "tolérance ± 10 %"]]},
+      {"title": "Valeurs normalisées", "rows": [["E6", "10 15 22 33 47 68", "± 20 %"], ["E12", "10 12 15 18 22 27 33 39 47 56 68 82", "± 10 %"], ["E24", "10 11 12 13 15 16 18 20 22 24 27 30 33 36 39 43 47 51 56 62 68 75 82 91", "± 5 %"]]},
+      {"title": "Marquage des composants", "rows": [["472", "47 × 10² = 4,7 kΩ", "résistance CMS à 3 chiffres"], ["4K7", "4,7 kΩ", "la lettre remplace la virgule"], ["R22", "0,22 Ω"], ["01C", "10 kΩ ± 1 %", "EIA-96 : code de valeur et lettre multiplicatrice"], ["104", "10 × 10⁴ pF = 100 nF", "condensateur"], ["4n7", "4,7 nF", "condensateur"], ["p33", "0,33 pF", "condensateur"]]}
+    ]
+  }
+}

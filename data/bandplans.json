@@ -1,0 +1,508 @@
+{
+  "sources": {
+    "1": "IARU Région 1 : plan HF du 16/10/2020, VHF Handbook 10.03 (février 2026)",
+    "2": "IARU Région 2 : plan de septembre 2020",
+    "3": "IARU Région 3 : document R3-004 rév. 2 (novembre 2024)"
+  },
+  "categories": {
+    "cw": "CW",
+    "narrow": "Modes étroits",
+    "digi": "Numérique",
+    "all": "Tous modes",
+    "beacon": "Balises",
+    "sat": "Satellite",
+    "fm": "FM, relais",
+    "atv": "ATV, large bande",
+    "guard": "Garde"
+  },
+  "plans": {
+    "1": {
+      "2200m": [
+        {"a": 135700, "b": 137800, "bw": 200, "cat": "narrow", "use": "CW, QRSS, modes numériques étroits"}
+      ],
+      "630m": [
+        {"a": 472000, "b": 475000, "bw": 200, "cat": "cw", "use": "CW"},
+        {"a": 475000, "b": 479000, "bw": 0, "cat": "narrow", "use": "CW, modes numériques étroits"}
+      ],
+      "160m": [
+        {"a": 1810000, "b": 1838000, "bw": 200, "cat": "cw", "use": "CW", "c": [[1836000, "QRP CW"]]},
+        {"a": 1838000, "b": 1840000, "bw": 500, "cat": "narrow", "use": "Modes étroits"},
+        {"a": 1840000, "b": 1843000, "bw": 2700, "cat": "digi", "use": "Tous modes, modes numériques"},
+        {"a": 1843000, "b": 2000000, "bw": 2700, "cat": "all", "use": "Tous modes"}
+      ],
+      "80m": [
+        {"a": 3500000, "b": 3510000, "bw": 200, "cat": "cw", "use": "CW, priorité au trafic intercontinental"},
+        {"a": 3510000, "b": 3560000, "bw": 200, "cat": "cw", "use": "CW, concours CW"},
+        {"a": 3560000, "b": 3570000, "bw": 200, "cat": "cw", "use": "CW", "c": [[3560000, "QRP CW"]]},
+        {"a": 3570000, "b": 3580000, "bw": 200, "cat": "digi", "use": "Modes numériques"},
+        {"a": 3580000, "b": 3590000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 3590000, "b": 3600000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 3600000, "b": 3620000, "bw": 2700, "cat": "digi", "use": "Tous modes, numérique, stations automatiques (ACDS)"},
+        {"a": 3620000, "b": 3650000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU"},
+        {"a": 3650000, "b": 3700000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[3690000, "QRP BLU"]]},
+        {"a": 3700000, "b": 3775000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[3735000, "Image"], [3760000, "Urgence Région 1"]]},
+        {"a": 3775000, "b": 3800000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU, priorité au trafic intercontinental"}
+      ],
+      "60m": [
+        {"a": 5351500, "b": 5354000, "bw": 200, "cat": "narrow", "use": "CW, modes étroits"},
+        {"a": 5354000, "b": 5366000, "bw": 2700, "cat": "all", "use": "Tous modes, BLS pour la phonie"},
+        {"a": 5366000, "b": 5366500, "bw": 20, "cat": "narrow", "use": "Modes étroits à signaux faibles"}
+      ],
+      "40m": [
+        {"a": 7000000, "b": 7040000, "bw": 200, "cat": "cw", "use": "CW", "c": [[7030000, "QRP CW"]]},
+        {"a": 7040000, "b": 7047000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 7047000, "b": 7050000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 7050000, "b": 7053000, "bw": 2700, "cat": "digi", "use": "Tous modes, numérique, stations automatiques (ACDS)"},
+        {"a": 7053000, "b": 7060000, "bw": 2700, "cat": "digi", "use": "Tous modes, modes numériques"},
+        {"a": 7060000, "b": 7100000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[7070000, "Voix numérique"], [7090000, "QRP BLU"]]},
+        {"a": 7100000, "b": 7130000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[7110000, "Urgence Région 1"]]},
+        {"a": 7130000, "b": 7175000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[7165000, "Image"]]},
+        {"a": 7175000, "b": 7200000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU, priorité au trafic intercontinental"}
+      ],
+      "30m": [
+        {"a": 10100000, "b": 10130000, "bw": 200, "cat": "cw", "use": "CW", "c": [[10116000, "QRP CW"]]},
+        {"a": 10130000, "b": 10150000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"}
+      ],
+      "20m": [
+        {"a": 14000000, "b": 14060000, "bw": 200, "cat": "cw", "use": "CW, concours CW", "c": [[14055000, "QRS"]]},
+        {"a": 14060000, "b": 14070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[14060000, "QRP CW"]]},
+        {"a": 14070000, "b": 14089000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 14089000, "b": 14099000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 14099000, "b": 14101000, "bw": 0, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 14101000, "b": 14112000, "bw": 2700, "cat": "digi", "use": "Tous modes, numérique, stations automatiques (ACDS)"},
+        {"a": 14112000, "b": 14125000, "bw": 2700, "cat": "all", "use": "Tous modes"},
+        {"a": 14125000, "b": 14300000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[14130000, "Voix numérique"], [14195000, "Expéditions DX, ± 5 kHz"], [14230000, "Image"], [14285000, "QRP BLU"]]},
+        {"a": 14300000, "b": 14350000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[14300000, "Urgence mondiale"]]}
+      ],
+      "17m": [
+        {"a": 18068000, "b": 18095000, "bw": 200, "cat": "cw", "use": "CW", "c": [[18086000, "QRP CW"]]},
+        {"a": 18095000, "b": 18105000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 18105000, "b": 18109000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 18109000, "b": 18111000, "bw": 0, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 18111000, "b": 18120000, "bw": 2700, "cat": "digi", "use": "Tous modes, numérique, stations automatiques (ACDS)"},
+        {"a": 18120000, "b": 18168000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[18130000, "QRP BLU"], [18150000, "Voix numérique"], [18160000, "Urgence mondiale"]]}
+      ],
+      "15m": [
+        {"a": 21000000, "b": 21070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[21055000, "QRS"], [21060000, "QRP CW"]]},
+        {"a": 21070000, "b": 21090000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 21090000, "b": 21110000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 21110000, "b": 21120000, "bw": 2700, "cat": "digi", "use": "Numérique, stations automatiques (ACDS), pas de BLU"},
+        {"a": 21120000, "b": 21149000, "bw": 500, "cat": "narrow", "use": "Modes étroits"},
+        {"a": 21149000, "b": 21151000, "bw": 0, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 21151000, "b": 21450000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[21180000, "Voix numérique"], [21285000, "QRP BLU"], [21340000, "Image"], [21360000, "Urgence mondiale"]]}
+      ],
+      "12m": [
+        {"a": 24890000, "b": 24915000, "bw": 200, "cat": "cw", "use": "CW", "c": [[24906000, "QRP CW"]]},
+        {"a": 24915000, "b": 24925000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 24925000, "b": 24929000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 24929000, "b": 24931000, "bw": 0, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 24931000, "b": 24940000, "bw": 2700, "cat": "digi", "use": "Tous modes, numérique, stations automatiques (ACDS)"},
+        {"a": 24940000, "b": 24990000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[24950000, "QRP BLU"], [24960000, "Voix numérique"]]}
+      ],
+      "10m": [
+        {"a": 28000000, "b": 28070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[28055000, "QRS"], [28060000, "QRP CW"]]},
+        {"a": 28070000, "b": 28120000, "bw": 500, "cat": "digi", "use": "Modes étroits numériques"},
+        {"a": 28120000, "b": 28150000, "bw": 500, "cat": "digi", "use": "Modes étroits, stations automatiques (ACDS)"},
+        {"a": 28150000, "b": 28190000, "bw": 500, "cat": "narrow", "use": "Modes étroits"},
+        {"a": 28190000, "b": 28225000, "bw": 0, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 28225000, "b": 28300000, "bw": 2700, "cat": "beacon", "use": "Balises"},
+        {"a": 28300000, "b": 28320000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 28320000, "b": 29000000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[28330000, "Voix numérique"], [28360000, "QRP BLU"], [28680000, "Image"]]},
+        {"a": 29000000, "b": 29100000, "bw": 6000, "cat": "all", "use": "Tous modes"},
+        {"a": 29100000, "b": 29200000, "bw": 6000, "cat": "fm", "use": "FM simplex, canaux de 10 kHz"},
+        {"a": 29200000, "b": 29300000, "bw": 6000, "cat": "digi", "use": "Numérique, stations automatiques (ACDS)"},
+        {"a": 29300000, "b": 29510000, "bw": 6000, "cat": "sat", "use": "Satellites"},
+        {"a": 29510000, "b": 29520000, "bw": 0, "cat": "guard", "use": "Garde"},
+        {"a": 29520000, "b": 29590000, "bw": 6000, "cat": "fm", "use": "FM, entrées de relais RH1 à RH8"},
+        {"a": 29590000, "b": 29620000, "bw": 6000, "cat": "fm", "use": "FM simplex", "c": [[29600000, "Appel FM"], [29610000, "Relais simplex"]]},
+        {"a": 29620000, "b": 29700000, "bw": 6000, "cat": "fm", "use": "FM, sorties de relais RH1 à RH8"}
+      ],
+      "6m": [
+        {"a": 50000000, "b": 50100000, "bw": 500, "cat": "cw", "use": "CW ; balises synchronisées de 50,000 à 50,030", "c": [[50050000, "CW"], [50090000, "CW intercontinental"]]},
+        {"a": 50100000, "b": 50200000, "bw": 2700, "cat": "all", "use": "BLU, CW ; 50,100 à 50,130 pour l'intercontinental", "c": [[50110000, "Appel intercontinental"], [50150000, "BLU international"]]},
+        {"a": 50200000, "b": 50300000, "bw": 2700, "cat": "all", "use": "BLU, CW", "c": [[50285000, "Crossband"]]},
+        {"a": 50300000, "b": 50400000, "bw": 2700, "cat": "digi", "use": "Modes numériques, CW", "c": [[50305000, "PSK"]]},
+        {"a": 50400000, "b": 50500000, "bw": 1000, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 50500000, "b": 50700000, "bw": 0, "cat": "all", "use": "Tous modes ; passerelles FM 50,540 à 50,580", "c": [[50630000, "Appel voix numérique"]]},
+        {"a": 50700000, "b": 50900000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, sorties de relais"},
+        {"a": 50900000, "b": 51200000, "bw": 0, "cat": "all", "use": "Tous modes, essais numériques large bande"},
+        {"a": 51200000, "b": 51400000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, entrées de relais"},
+        {"a": 51400000, "b": 52000000, "bw": 0, "cat": "all", "use": "Tous modes, FM simplex 51,410 à 51,590", "c": [[51510000, "Appel FM"]]}
+      ],
+      "4m": [
+        {"a": 70000000, "b": 70090000, "bw": 1000, "cat": "beacon", "use": "CW, numérique, balises coordonnées"},
+        {"a": 70090000, "b": 70100000, "bw": 1000, "cat": "beacon", "use": "Balises temporaires et personnelles"},
+        {"a": 70100000, "b": 70250000, "bw": 2700, "cat": "all", "use": "CW, BLU, numérique", "c": [[70185000, "Crossband"], [70200000, "CW et BLU"], [70250000, "Meteor scatter"]]},
+        {"a": 70250000, "b": 70294000, "bw": 12000, "cat": "fm", "use": "AM et FM", "c": [[70260000, "Appel AM et FM"], [70270000, "Modes numériques"]]},
+        {"a": 70294000, "b": 70500000, "bw": 12000, "cat": "fm", "use": "FM, canaux de 12,5 kHz", "c": [[70450000, "Appel FM"]]}
+      ],
+      "2m": [
+        {"a": 144000000, "b": 144025000, "bw": 2700, "cat": "sat", "use": "Satellites, descente uniquement"},
+        {"a": 144025000, "b": 144100000, "bw": 500, "cat": "cw", "use": "CW", "c": [[144050000, "CW"], [144100000, "Meteor scatter CW"]]},
+        {"a": 144100000, "b": 144150000, "bw": 500, "cat": "digi", "use": "CW, modes numériques, EME"},
+        {"a": 144150000, "b": 144400000, "bw": 2700, "cat": "all", "use": "BLU, CW, modes numériques", "c": [[144300000, "Appel BLU"]]},
+        {"a": 144400000, "b": 144490000, "bw": 500, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 144490000, "b": 144500000, "bw": 500, "cat": "digi", "use": "Balises personnelles à signaux faibles"},
+        {"a": 144500000, "b": 144794000, "bw": 20000, "cat": "all", "use": "Tous modes", "c": [[144500000, "Image"], [144600000, "Numérique, RTTY"], [144750000, "Liaison de service ATV"]]},
+        {"a": 144794000, "b": 144962500, "bw": 12000, "cat": "digi", "use": "Transmissions numériques ; passerelles voix 144,8125 à 144,8625", "c": [[144800000, "APRS"]]},
+        {"a": 144962500, "b": 145194000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, entrées de relais"},
+        {"a": 145194000, "b": 145206000, "bw": 12000, "cat": "sat", "use": "Communications spatiales"},
+        {"a": 145206000, "b": 145562500, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, simplex", "c": [[145237500, "Passerelle FM"], [145287500, "Passerelle FM"], [145337500, "Passerelle FM"], [145375000, "Appel voix numérique"], [145500000, "Appel FM"]]},
+        {"a": 145562500, "b": 145794000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, sorties de relais"},
+        {"a": 145794000, "b": 145806000, "bw": 12000, "cat": "sat", "use": "Communications spatiales", "c": [[145800000, "ISS"]]},
+        {"a": 145806000, "b": 146000000, "bw": 12000, "cat": "sat", "use": "Satellites uniquement"}
+      ],
+      "70cm": [
+        {"a": 430000000, "b": 432000000, "bw": 0, "cat": "all", "use": "Relais et liaisons numériques, selon le plan national"},
+        {"a": 432000000, "b": 432400000, "bw": 2700, "cat": "all", "use": "CW, BLU, modes numériques", "c": [[432050000, "CW"], [432200000, "Appel BLU"], [432350000, "Liaison de service hyper"], [432370000, "Meteor scatter"]]},
+        {"a": 432400000, "b": 432490000, "bw": 500, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 432490000, "b": 432500000, "bw": 500, "cat": "digi", "use": "Modes numériques expérimentaux"},
+        {"a": 432500000, "b": 433000000, "bw": 0, "cat": "all", "use": "Tous modes, entrées de relais (décalage 2 MHz)", "c": [[432500000, "APRS (nouvelle fréquence)"]]},
+        {"a": 433000000, "b": 433400000, "bw": 0, "cat": "fm", "use": "FM et voix numérique, relais"},
+        {"a": 433400000, "b": 433600000, "bw": 0, "cat": "fm", "use": "FM et voix numérique, simplex", "c": [[433400000, "SSTV"], [433450000, "Appel voix numérique"], [433500000, "Appel FM"]]},
+        {"a": 433600000, "b": 434000000, "bw": 0, "cat": "digi", "use": "Tous modes, communications numériques"},
+        {"a": 434000000, "b": 434600000, "bw": 0, "cat": "all", "use": "Tous modes, ATV"},
+        {"a": 434600000, "b": 435000000, "bw": 0, "cat": "fm", "use": "FM et voix numérique, sorties de relais"},
+        {"a": 435000000, "b": 436000000, "bw": 0, "cat": "sat", "use": "Satellites"},
+        {"a": 436000000, "b": 438000000, "bw": 0, "cat": "sat", "use": "Satellites, télévision numérique", "c": [[437000000, "DATV et données"]]},
+        {"a": 438000000, "b": 440000000, "bw": 0, "cat": "all", "use": "Tous modes, relais et canaux numériques"}
+      ],
+      "23cm": [
+        {"a": 1240000000, "b": 1241000000, "bw": 0, "cat": "all", "use": "Réservé, usages futurs"},
+        {"a": 1241000000, "b": 1243250000, "bw": 20000, "cat": "all", "use": "Tous modes, sorties de relais"},
+        {"a": 1243250000, "b": 1260000000, "bw": 0, "cat": "atv", "use": "ATV et DATV ; sorties de relais 1258,150 à 1259,350"},
+        {"a": 1260000000, "b": 1270000000, "bw": 0, "cat": "sat", "use": "Satellites"},
+        {"a": 1270000000, "b": 1272000000, "bw": 20000, "cat": "all", "use": "Tous modes, entrées de relais"},
+        {"a": 1272000000, "b": 1290994000, "bw": 0, "cat": "atv", "use": "ATV et DATV"},
+        {"a": 1290994000, "b": 1291494000, "bw": 20000, "cat": "fm", "use": "FM et voix numérique, entrées de relais RM0 à RM19"},
+        {"a": 1291494000, "b": 1296000000, "bw": 0, "cat": "all", "use": "Tous modes ; entrées de relais 1293,150 à 1294,350"},
+        {"a": 1296000000, "b": 1296150000, "bw": 500, "cat": "cw", "use": "CW, modes numériques ; EME 1296,000 à 1296,025"},
+        {"a": 1296150000, "b": 1296800000, "bw": 2700, "cat": "all", "use": "BLU, CW, modes numériques", "c": [[1296200000, "Bande étroite"], [1296500000, "Image"], [1296600000, "Données étroites"]]},
+        {"a": 1296800000, "b": 1296994000, "bw": 500, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 1296994000, "b": 1297494000, "bw": 20000, "cat": "fm", "use": "FM et voix numérique, sorties de relais RM0 à RM19"},
+        {"a": 1297494000, "b": 1298000000, "bw": 20000, "cat": "fm", "use": "FM et voix numérique, simplex", "c": [[1297500000, "Appel FM"], [1297725000, "Appel voix numérique"]]},
+        {"a": 1298000000, "b": 1299000000, "bw": 20000, "cat": "all", "use": "Tous modes, canaux de 25 kHz"},
+        {"a": 1299000000, "b": 1299750000, "bw": 150000, "cat": "digi", "use": "Données à haut débit"},
+        {"a": 1299750000, "b": 1300000000, "bw": 20000, "cat": "fm", "use": "FM et voix numérique"}
+      ],
+      "13cm": [
+        {"a": 2300000000, "b": 2320000000, "bw": 20000, "cat": "all", "use": "Tous modes, selon le plan national"},
+        {"a": 2320000000, "b": 2320800000, "bw": 2700, "cat": "all", "use": "CW, BLU, modes numériques ; EME 2320,000 à 2320,025", "c": [[2320200000, "Appel BLU"]]},
+        {"a": 2320800000, "b": 2321000000, "bw": 500, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 2321000000, "b": 2322000000, "bw": 20000, "cat": "fm", "use": "FM et voix numérique, simplex et relais"},
+        {"a": 2322000000, "b": 2400000000, "bw": 0, "cat": "atv", "use": "ATV 2322 à 2355 et 2370 à 2392, numérique, relais"},
+        {"a": 2400000000, "b": 2450000000, "bw": 0, "cat": "sat", "use": "Satellites ; ATV 2427 à 2443 si libre", "c": [[2400500000, "Bande étroite"]]}
+      ],
+      "3cm": [
+        {"a": 10000000000, "b": 10150000000, "bw": 0, "cat": "digi", "use": "Modes numériques"},
+        {"a": 10150000000, "b": 10250000000, "bw": 0, "cat": "all", "use": "Tous modes"},
+        {"a": 10250000000, "b": 10350000000, "bw": 0, "cat": "digi", "use": "Modes numériques"},
+        {"a": 10350000000, "b": 10368000000, "bw": 0, "cat": "all", "use": "Tous modes"},
+        {"a": 10368000000, "b": 10368800000, "bw": 2700, "cat": "all", "use": "Bande étroite", "c": [[10368200000, "Appel bande étroite"]]},
+        {"a": 10368800000, "b": 10369000000, "bw": 500, "cat": "beacon", "use": "Balises uniquement"},
+        {"a": 10369000000, "b": 10450000000, "bw": 0, "cat": "all", "use": "Tous modes"},
+        {"a": 10450000000, "b": 10500000000, "bw": 0, "cat": "sat", "use": "Satellites, tous modes", "c": [[10489750000, "QO-100, descente"]]}
+      ]
+    },
+    "2": {
+      "2200m": [
+        {"a": 135700, "b": 137800, "bw": 200, "cat": "narrow", "use": "Tous modes étroits, stations automatiques (ACDS)"}
+      ],
+      "630m": [
+        {"a": 472000, "b": 479000, "bw": 500, "cat": "narrow", "use": "CW, modes numériques, stations automatiques (ACDS)"}
+      ],
+      "160m": [
+        {"a": 1800000, "b": 1810000, "bw": 500, "cat": "digi", "use": "Modes numériques"},
+        {"a": 1810000, "b": 1830000, "bw": 200, "cat": "cw", "use": "CW", "c": [[1812000, "QRP CW"]]},
+        {"a": 1830000, "b": 1840000, "bw": 200, "cat": "cw", "use": "CW, fenêtre DX"},
+        {"a": 1840000, "b": 1850000, "bw": 2700, "cat": "all", "use": "Fenêtre DX, BLU prioritaire"},
+        {"a": 1850000, "b": 2000000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[1910000, "QRP BLU"]]}
+      ],
+      "80m": [
+        {"a": 3500000, "b": 3510000, "bw": 200, "cat": "cw", "use": "CW, fenêtre DX"},
+        {"a": 3510000, "b": 3560000, "bw": 200, "cat": "cw", "use": "CW, concours CW", "c": [[3555000, "QRS"]]},
+        {"a": 3560000, "b": 3570000, "bw": 200, "cat": "cw", "use": "CW", "c": [[3560000, "QRP CW"]]},
+        {"a": 3570000, "b": 3580000, "bw": 200, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 3580000, "b": 3590000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 3590000, "b": 3600000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 3600000, "b": 3625000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 3625000, "b": 3650000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU"},
+        {"a": 3650000, "b": 3700000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[3690000, "QRP BLU"]]},
+        {"a": 3700000, "b": 3775000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[3735000, "Image"], [3750000, "Urgence Région 2"]]},
+        {"a": 3775000, "b": 3800000, "bw": 2700, "cat": "all", "use": "Tous modes, fenêtre DX"},
+        {"a": 3800000, "b": 3875000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[3845000, "Image"]]},
+        {"a": 3875000, "b": 3900000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[3885000, "Appel AM"]]},
+        {"a": 3900000, "b": 4000000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[3985000, "Urgence Région 2"]]}
+      ],
+      "60m": [
+        {"a": 5351500, "b": 5354000, "bw": 500, "cat": "narrow", "use": "CW, modes numériques"},
+        {"a": 5354000, "b": 5366000, "bw": 2700, "cat": "all", "use": "Tous modes"},
+        {"a": 5366000, "b": 5366500, "bw": 20, "cat": "narrow", "use": "CW, numérique, stations automatiques (ACDS)"}
+      ],
+      "40m": [
+        {"a": 7000000, "b": 7025000, "bw": 200, "cat": "cw", "use": "CW, fenêtre DX"},
+        {"a": 7025000, "b": 7040000, "bw": 200, "cat": "cw", "use": "CW", "c": [[7030000, "QRP CW"]]},
+        {"a": 7040000, "b": 7047000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 7047000, "b": 7050000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 7050000, "b": 7053000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 7053000, "b": 7060000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[7060000, "Urgence Région 2"]]},
+        {"a": 7060000, "b": 7100000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[7070000, "Voix numérique"], [7090000, "QRP BLU"]]},
+        {"a": 7100000, "b": 7130000, "bw": 2700, "cat": "all", "use": "Tous modes"},
+        {"a": 7130000, "b": 7200000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[7165000, "Image"]]},
+        {"a": 7200000, "b": 7300000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[7240000, "Urgence Région 2"], [7275000, "Urgence Région 2"], [7285000, "QRP BLU"], [7290000, "Appel AM"]]}
+      ],
+      "30m": [
+        {"a": 10100000, "b": 10130000, "bw": 200, "cat": "cw", "use": "CW", "c": [[10116000, "QRP CW"]]},
+        {"a": 10130000, "b": 10140000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 10140000, "b": 10150000, "bw": 2700, "cat": "digi", "use": "CW, modes numériques"}
+      ],
+      "20m": [
+        {"a": 14000000, "b": 14025000, "bw": 200, "cat": "cw", "use": "CW, fenêtre DX"},
+        {"a": 14025000, "b": 14060000, "bw": 200, "cat": "cw", "use": "CW, concours CW", "c": [[14055000, "QRS"]]},
+        {"a": 14060000, "b": 14070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[14060000, "QRP CW"]]},
+        {"a": 14070000, "b": 14089000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 14089000, "b": 14099000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 14099000, "b": 14101000, "bw": 200, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 14101000, "b": 14112000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 14112000, "b": 14190000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU"},
+        {"a": 14190000, "b": 14200000, "bw": 2700, "cat": "all", "use": "Fenêtre DX, concours BLU"},
+        {"a": 14200000, "b": 14285000, "bw": 2700, "cat": "all", "use": "Tous modes, concours BLU", "c": [[14230000, "Image"], [14285000, "QRP BLU et appel AM"]]},
+        {"a": 14285000, "b": 14300000, "bw": 2700, "cat": "all", "use": "Tous modes"},
+        {"a": 14300000, "b": 14350000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[14300000, "Urgence mondiale"]]}
+      ],
+      "17m": [
+        {"a": 18068000, "b": 18095000, "bw": 200, "cat": "cw", "use": "CW", "c": [[18086000, "QRP CW"]]},
+        {"a": 18095000, "b": 18105000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 18105000, "b": 18109000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 18109000, "b": 18111000, "bw": 200, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 18111000, "b": 18120000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 18120000, "b": 18168000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[18130000, "QRP BLU"], [18160000, "Urgence mondiale"]]}
+      ],
+      "15m": [
+        {"a": 21000000, "b": 21070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[21060000, "QRP CW"]]},
+        {"a": 21070000, "b": 21090000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 21090000, "b": 21110000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 21110000, "b": 21120000, "bw": 2700, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 21120000, "b": 21149000, "bw": 500, "cat": "narrow", "use": "Modes étroits"},
+        {"a": 21149000, "b": 21151000, "bw": 200, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 21151000, "b": 21380000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[21285000, "QRP BLU"], [21340000, "Image"], [21360000, "Urgence mondiale"]]},
+        {"a": 21380000, "b": 21450000, "bw": 2700, "cat": "all", "use": "Tous modes"}
+      ],
+      "12m": [
+        {"a": 24890000, "b": 24915000, "bw": 200, "cat": "cw", "use": "CW", "c": [[24906000, "QRP CW"]]},
+        {"a": 24915000, "b": 24925000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 24925000, "b": 24929000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 24929000, "b": 24931000, "bw": 200, "cat": "beacon", "use": "Balises IBP uniquement"},
+        {"a": 24931000, "b": 24940000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 24940000, "b": 24990000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[24950000, "QRP BLU"]]}
+      ],
+      "10m": [
+        {"a": 28000000, "b": 28070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[28055000, "QRS"], [28060000, "QRP CW"]]},
+        {"a": 28070000, "b": 28120000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 28120000, "b": 28150000, "bw": 500, "cat": "digi", "use": "CW, numérique, stations automatiques (ACDS)"},
+        {"a": 28150000, "b": 28190000, "bw": 500, "cat": "digi", "use": "CW, modes numériques"},
+        {"a": 28190000, "b": 28225000, "bw": 200, "cat": "beacon", "use": "Balises", "c": [[28200000, "Balises IBP"]]},
+        {"a": 28225000, "b": 28300000, "bw": 2700, "cat": "beacon", "use": "Balises, tous modes"},
+        {"a": 28300000, "b": 28320000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 28320000, "b": 29000000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[28330000, "Voix numérique"], [28360000, "QRP BLU"], [28680000, "Image"]]},
+        {"a": 29000000, "b": 29200000, "bw": 6000, "cat": "all", "use": "Tous modes, AM de préférence"},
+        {"a": 29200000, "b": 29300000, "bw": 6000, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 29300000, "b": 29510000, "bw": 6000, "cat": "sat", "use": "Satellites"},
+        {"a": 29510000, "b": 29520000, "bw": 0, "cat": "guard", "use": "Garde, aucune émission"},
+        {"a": 29520000, "b": 29590000, "bw": 6000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 29590000, "b": 29620000, "bw": 6000, "cat": "fm", "use": "FM simplex", "c": [[29600000, "Appel FM"]]},
+        {"a": 29620000, "b": 29700000, "bw": 6000, "cat": "fm", "use": "Sorties de relais"}
+      ],
+      "6m": [
+        {"a": 50000000, "b": 50100000, "bw": 500, "cat": "cw", "use": "CW, balises"},
+        {"a": 50100000, "b": 50125000, "bw": 2700, "cat": "all", "use": "Fenêtre DX, CW et BLU", "c": [[50110000, "Appel DX"]]},
+        {"a": 50125000, "b": 50400000, "bw": 2700, "cat": "all", "use": "CW, BLU, modes numériques", "c": [[50305000, "PSK"]]},
+        {"a": 50400000, "b": 50500000, "bw": 2700, "cat": "beacon", "use": "Balises, stations automatiques (ACDS)"},
+        {"a": 50500000, "b": 50600000, "bw": 2700, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 50600000, "b": 50800000, "bw": 12000, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 50800000, "b": 51000000, "bw": 12000, "cat": "all", "use": "Radiocommande, canaux de 20 kHz"},
+        {"a": 51000000, "b": 51110000, "bw": 2700, "cat": "all", "use": "Fenêtre DX, CW et BLU"},
+        {"a": 51110000, "b": 51500000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 51500000, "b": 51620000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, simplex"},
+        {"a": 51620000, "b": 52000000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"},
+        {"a": 52000000, "b": 52100000, "bw": 12000, "cat": "fm", "use": "Passerelles Internet"},
+        {"a": 52100000, "b": 54000000, "bw": 12000, "cat": "all", "use": "Tous modes"}
+      ],
+      "2m": [
+        {"a": 144000000, "b": 144110000, "bw": 500, "cat": "cw", "use": "CW, EME ; satellites 144,000 à 144,025"},
+        {"a": 144110000, "b": 144150000, "bw": 2700, "cat": "digi", "use": "CW, numérique, EME"},
+        {"a": 144150000, "b": 144275000, "bw": 2700, "cat": "all", "use": "Signaux faibles, BLU", "c": [[144200000, "Appel BLU"]]},
+        {"a": 144275000, "b": 144300000, "bw": 500, "cat": "beacon", "use": "Balises"},
+        {"a": 144300000, "b": 144360000, "bw": 2700, "cat": "all", "use": "CW, BLU", "c": [[144300000, "Appel"]]},
+        {"a": 144360000, "b": 144400000, "bw": 12000, "cat": "digi", "use": "Numérique, stations automatiques (ACDS)", "c": [[144390000, "APRS"]]},
+        {"a": 144400000, "b": 144500000, "bw": 500, "cat": "beacon", "use": "Balises, stations automatiques (ACDS)"},
+        {"a": 144500000, "b": 144600000, "bw": 0, "cat": "all", "use": "Choix national"},
+        {"a": 144600000, "b": 144900000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 144900000, "b": 145000000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique"},
+        {"a": 145000000, "b": 145100000, "bw": 12000, "cat": "digi", "use": "Numérique, passerelles Internet"},
+        {"a": 145100000, "b": 145200000, "bw": 0, "cat": "all", "use": "Choix national"},
+        {"a": 145200000, "b": 145500000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"},
+        {"a": 145500000, "b": 145790000, "bw": 12000, "cat": "all", "use": "Tous modes"},
+        {"a": 145790000, "b": 145800000, "bw": 0, "cat": "guard", "use": "Garde, aucune émission"},
+        {"a": 145800000, "b": 146000000, "bw": 12000, "cat": "sat", "use": "Satellites uniquement"},
+        {"a": 146000000, "b": 146390000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 146390000, "b": 146600000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, simplex", "c": [[146520000, "Appel FM"]]},
+        {"a": 146600000, "b": 146990000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"},
+        {"a": 146990000, "b": 147400000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 147400000, "b": 147590000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, simplex"},
+        {"a": 147590000, "b": 148000000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"}
+      ],
+      "1.35m": [
+        {"a": 220000000, "b": 222000000, "bw": 12000, "cat": "digi", "use": "Tous modes, stations automatiques (ACDS)"},
+        {"a": 222000000, "b": 222050000, "bw": 500, "cat": "cw", "use": "CW, numérique, EME"},
+        {"a": 222050000, "b": 222070000, "bw": 500, "cat": "beacon", "use": "Balises"},
+        {"a": 222070000, "b": 222150000, "bw": 2700, "cat": "all", "use": "Signaux faibles, BLU", "c": [[222100000, "Appel BLU"]]},
+        {"a": 222150000, "b": 222250000, "bw": 0, "cat": "all", "use": "Choix national"},
+        {"a": 222250000, "b": 223380000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 223380000, "b": 223520000, "bw": 12000, "cat": "fm", "use": "FM et voix numérique, simplex"},
+        {"a": 223520000, "b": 223750000, "bw": 12000, "cat": "digi", "use": "Numérique, liaisons, passerelles"},
+        {"a": 223750000, "b": 223850000, "bw": 12000, "cat": "fm", "use": "Choix national"},
+        {"a": 223850000, "b": 225000000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"}
+      ],
+      "70cm": [
+        {"a": 430000000, "b": 432000000, "bw": 0, "cat": "atv", "use": "ATV"},
+        {"a": 432000000, "b": 432100000, "bw": 500, "cat": "cw", "use": "CW, numérique, EME"},
+        {"a": 432100000, "b": 432300000, "bw": 2700, "cat": "all", "use": "Signaux faibles, BLU", "c": [[432100000, "Appel BLU"]]},
+        {"a": 432300000, "b": 432420000, "bw": 2700, "cat": "beacon", "use": "Balises"},
+        {"a": 432420000, "b": 433000000, "bw": 2700, "cat": "all", "use": "CW, BLU, numérique"},
+        {"a": 433000000, "b": 433100000, "bw": 12000, "cat": "digi", "use": "Numérique, passerelles Internet"},
+        {"a": 433100000, "b": 435000000, "bw": 0, "cat": "all", "use": "Choix national"},
+        {"a": 435000000, "b": 438000000, "bw": 0, "cat": "sat", "use": "Satellites uniquement"},
+        {"a": 438000000, "b": 440000000, "bw": 0, "cat": "all", "use": "Choix national"}
+      ],
+      "33cm": [
+        {"a": 902000000, "b": 902075000, "bw": 0, "cat": "all", "use": "Choix national"},
+        {"a": 902075000, "b": 902125000, "bw": 2700, "cat": "all", "use": "CW, BLU", "c": [[902100000, "Appel"]]},
+        {"a": 902125000, "b": 903000000, "bw": 12000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 903000000, "b": 903100000, "bw": 2700, "cat": "all", "use": "CW, BLU, numérique, balises"},
+        {"a": 903100000, "b": 903400000, "bw": 2700, "cat": "all", "use": "CW, BLU", "c": [[903100000, "Appel"]]},
+        {"a": 903400000, "b": 909000000, "bw": 0, "cat": "all", "use": "Tous modes, liaisons"},
+        {"a": 909000000, "b": 927000000, "bw": 0, "cat": "atv", "use": "Large bande, ATV et DATV"},
+        {"a": 927000000, "b": 927125000, "bw": 12000, "cat": "fm", "use": "FM simplex"},
+        {"a": 927125000, "b": 928000000, "bw": 12000, "cat": "fm", "use": "Sorties de relais"}
+      ],
+      "23cm": [
+        {"a": 1240000000, "b": 1246000000, "bw": 0, "cat": "atv", "use": "ATV, canal 1"},
+        {"a": 1246000000, "b": 1248000000, "bw": 20000, "cat": "fm", "use": "Liaisons point à point"},
+        {"a": 1248000000, "b": 1252000000, "bw": 20000, "cat": "digi", "use": "Numérique"},
+        {"a": 1252000000, "b": 1258000000, "bw": 0, "cat": "atv", "use": "ATV, canal 2"},
+        {"a": 1258000000, "b": 1260000000, "bw": 20000, "cat": "fm", "use": "Liaisons point à point"},
+        {"a": 1260000000, "b": 1270000000, "bw": 0, "cat": "sat", "use": "Montée satellite prioritaire, expérimental"},
+        {"a": 1270000000, "b": 1276000000, "bw": 20000, "cat": "fm", "use": "Entrées de relais"},
+        {"a": 1276000000, "b": 1282000000, "bw": 0, "cat": "atv", "use": "ATV, canal 3"},
+        {"a": 1282000000, "b": 1288000000, "bw": 20000, "cat": "fm", "use": "Sorties de relais"},
+        {"a": 1288000000, "b": 1294000000, "bw": 0, "cat": "all", "use": "Large bande expérimental, ATV simplex"},
+        {"a": 1294000000, "b": 1295000000, "bw": 20000, "cat": "fm", "use": "FM simplex", "c": [[1294500000, "Appel FM"]]},
+        {"a": 1295000000, "b": 1295800000, "bw": 0, "cat": "all", "use": "Image bande étroite, expérimental"},
+        {"a": 1295800000, "b": 1296080000, "bw": 2700, "cat": "all", "use": "CW, BLU, numérique, EME"},
+        {"a": 1296080000, "b": 1296200000, "bw": 2700, "cat": "all", "use": "CW, BLU", "c": [[1296100000, "Appel"]]},
+        {"a": 1296200000, "b": 1296400000, "bw": 500, "cat": "beacon", "use": "Balises"},
+        {"a": 1296400000, "b": 1297000000, "bw": 2700, "cat": "all", "use": "Bande étroite"},
+        {"a": 1297000000, "b": 1300000000, "bw": 150000, "cat": "digi", "use": "Numérique"}
+      ]
+    },
+    "3": {
+      "2200m": [
+        {"a": 135700, "b": 137800, "bw": 500, "cat": "narrow", "use": "CW, QRSS, modes numériques"}
+      ],
+      "630m": [
+        {"a": 472000, "b": 479000, "bw": 500, "cat": "narrow", "use": "CW, modes numériques"}
+      ],
+      "160m": [
+        {"a": 1800000, "b": 1830000, "bw": 200, "cat": "cw", "use": "CW"},
+        {"a": 1830000, "b": 1840000, "bw": 500, "cat": "narrow", "use": "CW, modes étroits", "c": [[1836000, "QRP CW"]]},
+        {"a": 1840000, "b": 2000000, "bw": 2700, "cat": "all", "use": "Tous modes"}
+      ],
+      "80m": [
+        {"a": 3500000, "b": 3510000, "bw": 200, "cat": "cw", "use": "CW, DX"},
+        {"a": 3510000, "b": 3535000, "bw": 200, "cat": "cw", "use": "CW"},
+        {"a": 3535000, "b": 3600000, "bw": 2700, "cat": "all", "use": "CW, phonie, numérique", "c": [[3560000, "QRP CW"]]},
+        {"a": 3600000, "b": 3775000, "bw": 2700, "cat": "all", "use": "CW, phonie, numérique", "c": [[3600000, "Urgence, ± 5 kHz"], [3690000, "Voix numérique et QRP BLU"], [3735000, "Image"]]},
+        {"a": 3775000, "b": 3800000, "bw": 2700, "cat": "all", "use": "CW, phonie, DX", "c": [[3795000, "DX phonie"]]},
+        {"a": 3800000, "b": 3900000, "bw": 2700, "cat": "all", "use": "CW, phonie, numérique", "c": [[3845000, "Image"]]}
+      ],
+      "60m": [
+        {"a": 5351500, "b": 5354000, "bw": 500, "cat": "narrow", "use": "CW, modes étroits"},
+        {"a": 5354000, "b": 5366000, "bw": 2700, "cat": "all", "use": "Tous modes, BLS pour la phonie"},
+        {"a": 5366000, "b": 5366500, "bw": 20, "cat": "narrow", "use": "Signaux faibles"}
+      ],
+      "40m": [
+        {"a": 7000000, "b": 7030000, "bw": 200, "cat": "cw", "use": "CW"},
+        {"a": 7030000, "b": 7040000, "bw": 2700, "cat": "all", "use": "CW, modes étroits, phonie", "c": [[7030000, "QRP CW"]]},
+        {"a": 7040000, "b": 7060000, "bw": 2700, "cat": "all", "use": "Tous modes"},
+        {"a": 7060000, "b": 7100000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[7070000, "Voix numérique"], [7090000, "QRP BLU"], [7095000, "DX phonie"]]},
+        {"a": 7100000, "b": 7200000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[7110000, "Urgence, ± 5 kHz"], [7165000, "Image"]]}
+      ],
+      "30m": [
+        {"a": 10100000, "b": 10130000, "bw": 200, "cat": "cw", "use": "CW", "c": [[10116000, "QRP CW"]]},
+        {"a": 10130000, "b": 10150000, "bw": 500, "cat": "digi", "use": "CW, modes étroits numériques"}
+      ],
+      "20m": [
+        {"a": 14000000, "b": 14070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[14055000, "QRS"], [14060000, "QRP CW"]]},
+        {"a": 14070000, "b": 14100000, "bw": 500, "cat": "digi", "use": "CW, modes étroits", "c": [[14100000, "Balises IBP"]]},
+        {"a": 14100000, "b": 14112000, "bw": 2700, "cat": "digi", "use": "CW, numérique, phonie"},
+        {"a": 14112000, "b": 14350000, "bw": 2700, "cat": "all", "use": "CW, phonie", "c": [[14130000, "Voix numérique"], [14195000, "DX phonie"], [14230000, "Image"], [14285000, "QRP BLU"], [14300000, "Urgence mondiale"]]}
+      ],
+      "17m": [
+        {"a": 18068000, "b": 18095000, "bw": 200, "cat": "cw", "use": "CW", "c": [[18086000, "QRP CW"]]},
+        {"a": 18095000, "b": 18110000, "bw": 2700, "cat": "digi", "use": "CW, modes étroits numériques"},
+        {"a": 18110000, "b": 18120000, "bw": 2700, "cat": "all", "use": "CW, modes étroits, phonie", "c": [[18110000, "Balises IBP"]]},
+        {"a": 18120000, "b": 18168000, "bw": 2700, "cat": "all", "use": "CW, phonie", "c": [[18130000, "QRP BLU"], [18160000, "Urgence et voix numérique"]]}
+      ],
+      "15m": [
+        {"a": 21000000, "b": 21070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[21055000, "QRS"], [21060000, "QRP CW"]]},
+        {"a": 21070000, "b": 21110000, "bw": 500, "cat": "digi", "use": "CW, modes étroits"},
+        {"a": 21110000, "b": 21150000, "bw": 2700, "cat": "digi", "use": "CW, numérique"},
+        {"a": 21150000, "b": 21450000, "bw": 2700, "cat": "all", "use": "CW, phonie", "c": [[21150000, "Balises IBP"], [21180000, "Voix numérique"], [21295000, "DX phonie"], [21340000, "Image"], [21360000, "Urgence mondiale"]]}
+      ],
+      "12m": [
+        {"a": 24890000, "b": 24915000, "bw": 200, "cat": "cw", "use": "CW", "c": [[24906000, "QRP CW"]]},
+        {"a": 24915000, "b": 24930000, "bw": 500, "cat": "digi", "use": "CW, modes étroits"},
+        {"a": 24930000, "b": 24940000, "bw": 2700, "cat": "all", "use": "CW, modes étroits, phonie", "c": [[24930000, "Balises IBP"]]},
+        {"a": 24940000, "b": 24990000, "bw": 2700, "cat": "all", "use": "CW, phonie", "c": [[24950000, "QRP BLU"], [24960000, "Voix numérique"]]}
+      ],
+      "10m": [
+        {"a": 28000000, "b": 28070000, "bw": 200, "cat": "cw", "use": "CW", "c": [[28055000, "QRS"]]},
+        {"a": 28070000, "b": 28190000, "bw": 500, "cat": "digi", "use": "CW, modes étroits"},
+        {"a": 28190000, "b": 28225000, "bw": 200, "cat": "beacon", "use": "Balises", "c": [[28200000, "Balises IBP"]]},
+        {"a": 28225000, "b": 29100000, "bw": 2700, "cat": "all", "use": "Tous modes", "c": [[28330000, "Voix numérique"], [28360000, "QRP BLU"], [28495000, "DX phonie"], [28680000, "Image"]]},
+        {"a": 29100000, "b": 29300000, "bw": 6000, "cat": "all", "use": "Tous modes"},
+        {"a": 29300000, "b": 29510000, "bw": 6000, "cat": "sat", "use": "Satellites"},
+        {"a": 29510000, "b": 29590000, "bw": 6000, "cat": "fm", "use": "Entrées de relais FM"},
+        {"a": 29590000, "b": 29620000, "bw": 6000, "cat": "fm", "use": "FM simplex", "c": [[29600000, "Appel FM"]]},
+        {"a": 29620000, "b": 29700000, "bw": 6000, "cat": "fm", "use": "Sorties de relais FM"}
+      ],
+      "6m": [
+        {"a": 50000000, "b": 50100000, "bw": 200, "cat": "cw", "use": "CW ; balises 50,020 à 50,080"},
+        {"a": 50100000, "b": 50500000, "bw": 2700, "cat": "all", "use": "CW, phonie, numérique", "c": [[50110000, "Appel DX"]]},
+        {"a": 50500000, "b": 54000000, "bw": 0, "cat": "all", "use": "Tous modes, large bande"}
+      ],
+      "2m": [
+        {"a": 144000000, "b": 144025000, "bw": 2700, "cat": "digi", "use": "Modes étroits numériques, satellites"},
+        {"a": 144025000, "b": 144035000, "bw": 0, "cat": "cw", "use": "EME, signaux faibles"},
+        {"a": 144035000, "b": 145800000, "bw": 25000, "cat": "all", "use": "Tous modes", "c": [[144100000, "Appel DX"]]},
+        {"a": 145800000, "b": 146000000, "bw": 25000, "cat": "sat", "use": "Satellites, tous modes"},
+        {"a": 146000000, "b": 148000000, "bw": 0, "cat": "all", "use": "Tous modes"}
+      ],
+      "70cm": [
+        {"a": 430000000, "b": 431900000, "bw": 25000, "cat": "all", "use": "Tous modes"},
+        {"a": 431900000, "b": 432240000, "bw": 2700, "cat": "all", "use": "EME, signaux faibles"},
+        {"a": 432240000, "b": 435000000, "bw": 25000, "cat": "all", "use": "Tous modes"},
+        {"a": 435000000, "b": 438000000, "bw": 0, "cat": "sat", "use": "Satellites"},
+        {"a": 438000000, "b": 440000000, "bw": 0, "cat": "all", "use": "Tous modes"}
+      ],
+      "23cm": [
+        {"a": 1240000000, "b": 1260000000, "bw": 0, "cat": "all", "use": "Tous modes"},
+        {"a": 1260000000, "b": 1270000000, "bw": 0, "cat": "sat", "use": "Satellites, montée uniquement"},
+        {"a": 1270000000, "b": 1296000000, "bw": 0, "cat": "all", "use": "Tous modes"},
+        {"a": 1296000000, "b": 1297000000, "bw": 2700, "cat": "all", "use": "EME, signaux faibles, BLU"},
+        {"a": 1297000000, "b": 1300000000, "bw": 0, "cat": "all", "use": "Tous modes"}
+      ]
+    }
+  }
+}
